@@ -111,8 +111,8 @@
 ## 🐍 Contributions
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Nurzhigit97/Nurzhigit97/output/snake-dark.svg">
-  <img src="https://raw.githubusercontent.com/Nurzhigit97/Nurzhigit97/output/snake-light.svg" alt="Contribution graph eaten by a snake">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Nurzhigit97/github-profile/output/snake-dark.svg">
+  <img src="https://raw.githubusercontent.com/Nurzhigit97/github-profile/output/snake-light.svg" alt="Contribution graph eaten by a snake">
 </picture>
 
 <div align="center"><sub>Projects and stack are synced daily from my portfolio database · updated 2026-12-11</sub></div>
