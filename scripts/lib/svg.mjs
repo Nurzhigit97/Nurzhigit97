@@ -20,25 +20,6 @@ export const esc = (s) =>
 /** Примерная ширина текста (SVG не умеет переносить сам) */
 export const textWidth = (s, size, bold = false) => [...String(s)].length * size * (bold ? 0.6 : 0.53);
 
-/** Перенос по словам в строки не шире maxWidth; лишнее обрезается с «…» */
-export function wrap(text, size, maxWidth, maxLines = Infinity) {
-  const lines = [];
-  let line = '';
-  for (const word of String(text).split(/\s+/).filter(Boolean)) {
-    const next = line ? `${line} ${word}` : word;
-    if (textWidth(next, size) > maxWidth && line) {
-      lines.push(line);
-      line = word;
-    } else line = next;
-  }
-  if (line) lines.push(line);
-  if (lines.length > maxLines) {
-    lines.length = maxLines;
-    lines[maxLines - 1] = `${lines[maxLines - 1].replace(/[\s,.;:—-]+\S*$/, '')}…`;
-  }
-  return lines;
-}
-
 /** Раскладка «чипов» (технологий) по строкам. Возвращает { svg, height }. */
 export function chips(items, { x, y, maxWidth, t, size = 12, color }) {
   const padX = 9;
@@ -70,14 +51,6 @@ export const BASE_STYLE = `
   text { font-family: ${FONT}; }
   @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
 `;
-
-/** Переливающийся градиент для полосы/рамки: id, цвета темы, период в секундах */
-export function flowingGradient(id, t, seconds = 6) {
-  return `<linearGradient id="${id}" x1="0" x2="1" spreadMethod="reflect">
-    <stop offset="0" stop-color="${t.accent}"/><stop offset=".5" stop-color="${t.accent2}"/><stop offset="1" stop-color="${t.accent}"/>
-    <animateTransform attributeName="gradientTransform" type="translate" values="0 0;1 0;0 0" dur="${seconds}s" repeatCount="indefinite"/>
-  </linearGradient>`;
-}
 
 /** Отблеск, проходящий по карточке слева направо (width × height), раз в period секунд */
 export function shine(width, height, color = "#fff", period = 7) {

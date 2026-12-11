@@ -26,10 +26,8 @@ async function collection(name) {
 }
 
 export async function loadContent() {
-  const [projects, skillCategories, skills] = await Promise.all(
-    ['projects', 'skillCategories', 'skills'].map(collection),
-  );
-  return { projects, skillCategories, skills };
+  const [skillCategories, skills] = await Promise.all(['skillCategories', 'skills'].map(collection));
+  return { skillCategories, skills };
 }
 
 /** Текст из базы: строка или { ru, en, ky } — для профиля берём английский */

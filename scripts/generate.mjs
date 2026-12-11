@@ -4,7 +4,6 @@ import { mkdirSync, writeFileSync } from 'node:fs';
 import { en, loadContent } from './lib/firestore.mjs';
 import { THEMES } from './lib/svg.mjs';
 import { renderHeader } from './render/header.mjs';
-import { renderProjectCard } from './render/project-card.mjs';
 import { renderStack } from './render/stack.mjs';
 
 const USER = 'Nurzhigit97';
@@ -120,7 +119,6 @@ mkdirSync('assets', { recursive: true });
 for (const [theme, t] of Object.entries(THEMES)) {
   writeFileSync(`assets/header-${theme}.svg`, renderHeader(t, HEADER));
   writeFileSync(`assets/stack-${theme}.svg`, renderStack(t, content));
-  for (const p of content.projects) writeFileSync(`assets/project-${p.id}-${theme}.svg`, renderProjectCard(t, p));
 }
 writeFileSync('README.md', readme(content));
-console.log(`✓ README и ${content.projects.length * 2 + 4} SVG из Firestore`);
+console.log('✓ README и 4 SVG из Firestore');
