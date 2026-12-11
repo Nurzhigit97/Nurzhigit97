@@ -45,12 +45,50 @@ const picture = (name, alt, width) => `<picture>
 const badge = (label, color, logo, url) =>
   `<a href="${url}"><img src="https://img.shields.io/badge/${encodeURIComponent(label)}-${color}?style=for-the-badge&logo=${logo}&logoColor=white" alt="${label}"></a>`;
 
+// Бейджи стека в стиле shields.io: показываются только технологии, которые есть в Firestore.
+const STACK_BADGES = [
+  ['Flutter', 'Flutter', '02569B', 'flutter'],
+  ['Dart', 'Dart', '0175C2', 'dart'],
+  ['Firebase Push', 'Firebase', 'DD2C00', 'firebase'],
+  ['Hive', 'Hive', 'FFA000', 'hive'],
+  ['Shorebird', 'Shorebird', '0F172A', 'flutter'],
+  ['Git', 'Git', 'F05032', 'git'],
+  ['GitLab', 'GitLab', 'FC6D26', 'gitlab'],
+  ['Jira', 'Jira', '0052CC', 'jira'],
+  ['Figma', 'Figma', 'F24E1E', 'figma'],
+];
+const PLATFORM_BADGES = [
+  ['iOS', '000000', 'apple'],
+  ['Android', '3DDC84', 'android'],
+];
+
+const stackBadge = (label, color, logo) =>
+  `<img src="https://img.shields.io/badge/${encodeURIComponent(label)}-${color}?style=for-the-badge&logo=${logo}&logoColor=white" alt="${label}">`;
+
+function stackBadges(skills) {
+  const names = new Set(skills.map((s) => en(s.name)));
+  return [
+    ...STACK_BADGES.filter(([skill]) => names.has(skill)).map(([, label, color, logo]) => stackBadge(label, color, logo)),
+    ...PLATFORM_BADGES.map(([label, color, logo]) => stackBadge(label, color, logo)),
+  ].join('\n');
+}
+
+// Внешние карточки статистики: тёмная и светлая версии через <picture>.
+const themed = (dark, light, alt, width) => `<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="${dark}">
+  <img src="${light}" alt="${alt}"${width ? ` width="${width}"` : ''}>
+</picture>`;
+const streak = (theme) =>
+  `https://streak-stats.demolab.com/?user=${USER}&theme=${theme}&hide_border=true&date_format=M%20j%5B%2C%20Y%5D`;
+const trophies = (theme) =>
+  `https://github-trophies.vercel.app/?username=${USER}&theme=${theme}&no-frame=true&no-bg=true&margin-w=6&row=1&column=7`;
+
 function projectLink(p) {
   const store = (p.links ?? []).find((l) => l.type === 'web') ?? (p.links ?? [])[0];
   return store?.url ?? `${PORTFOLIO}#projects`;
 }
 
-function readme({ projects }) {
+function readme({ projects, skills }) {
   const cards = projects.map(
     (p) => `<a href="${projectLink(p)}">${picture(`project-${p.id}`, en(p.title), '100%')}</a>`,
   );
@@ -79,7 +117,9 @@ ${rows.join('\n')}
 
 <sub>Click a card to open the app or website · more details, screenshots and store links in the <a href="${PORTFOLIO}#projects">portfolio</a>.</sub>
 
-## 🧰 Stack
+## 💻 Tech Stack
+
+${stackBadges(skills)}
 
 ${picture('stack', 'Tech stack')}
 
@@ -90,6 +130,22 @@ ${picture('stack', 'Tech stack')}
 ${EXPERIENCE.map(([c, p, w]) => `| **${c}** | ${p} | ${w} |`).join('\n')}
 
 🎓 Kyrgyz National University named after J. Balasagyn — Software Engineering, 2019–2023
+
+## 📊 GitHub Stats
+
+<div align="center">
+
+${themed(streak('dark'), streak('default'), 'GitHub streak stats')}
+
+</div>
+
+## 🏆 GitHub Trophies
+
+<div align="center">
+
+${themed(trophies('onedark'), trophies('flat'), 'GitHub trophies')}
+
+</div>
 
 ## 🐍 Contributions
 
