@@ -12,6 +12,28 @@
 
 </div>
 
+## 📊 GitHub Stats
+
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=Nurzhigit97&theme=dark&hide_border=true&date_format=M%20j%5B%2C%20Y%5D">
+  <img src="https://streak-stats.demolab.com/?user=Nurzhigit97&theme=default&hide_border=true&date_format=M%20j%5B%2C%20Y%5D" alt="GitHub streak stats">
+</picture>
+
+</div>
+
+## 🏆 GitHub Trophies
+
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-trophies.vercel.app/?username=Nurzhigit97&theme=onedark&no-frame=true&no-bg=true&margin-w=6&row=1&column=7">
+  <img src="https://github-trophies.vercel.app/?username=Nurzhigit97&theme=flat&no-frame=true&no-bg=true&margin-w=6&row=1&column=7" alt="GitHub trophies">
+</picture>
+
+</div>
+
 ## 📱 Projects
 
 <table>
@@ -54,28 +76,6 @@
 </table>
 
 <sub>Click a card to open the app or website · more details, screenshots and store links in the <a href="https://nurzhigit-portfolio.web.app/?utm_source=github#projects">portfolio</a>.</sub>
-
-## 📊 GitHub Stats
-
-<div align="center">
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=Nurzhigit97&theme=dark&hide_border=true&date_format=M%20j%5B%2C%20Y%5D">
-  <img src="https://streak-stats.demolab.com/?user=Nurzhigit97&theme=default&hide_border=true&date_format=M%20j%5B%2C%20Y%5D" alt="GitHub streak stats">
-</picture>
-
-</div>
-
-## 🏆 GitHub Trophies
-
-<div align="center">
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-trophies.vercel.app/?username=Nurzhigit97&theme=onedark&no-frame=true&no-bg=true&margin-w=6&row=1&column=7">
-  <img src="https://github-trophies.vercel.app/?username=Nurzhigit97&theme=flat&no-frame=true&no-bg=true&margin-w=6&row=1&column=7" alt="GitHub trophies">
-</picture>
-
-</div>
 
 ## 💻 Tech Stack
 

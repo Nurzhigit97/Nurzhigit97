@@ -109,14 +109,6 @@ ${badge('Email', 'EA4335', 'gmail', 'mailto:shaidievn@gmail.com')}
 
 </div>
 
-## 📱 Projects
-
-<table>
-${rows.join('\n')}
-</table>
-
-<sub>Click a card to open the app or website · more details, screenshots and store links in the <a href="${PORTFOLIO}#projects">portfolio</a>.</sub>
-
 ## 📊 GitHub Stats
 
 <div align="center">
@@ -132,6 +124,14 @@ ${themed(streak('dark'), streak('default'), 'GitHub streak stats')}
 ${themed(trophies('onedark'), trophies('flat'), 'GitHub trophies')}
 
 </div>
+
+## 📱 Projects
+
+<table>
+${rows.join('\n')}
+</table>
+
+<sub>Click a card to open the app or website · more details, screenshots and store links in the <a href="${PORTFOLIO}#projects">portfolio</a>.</sub>
 
 ## 💻 Tech Stack
 
