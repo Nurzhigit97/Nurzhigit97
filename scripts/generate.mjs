@@ -1,7 +1,7 @@
 // Генерирует README.md и SVG-карточки в assets/ из контента портфолио (Firestore).
 // Запуск: node scripts/generate.mjs — локально или по расписанию в GitHub Actions.
 import { mkdirSync, writeFileSync } from 'node:fs';
-import { en, loadContent } from './lib/firestore.mjs';
+import { en, loadContent, loadFile } from './lib/firestore.mjs';
 import { THEMES } from './lib/svg.mjs';
 import { renderHeader } from './render/header.mjs';
 import { renderStack } from './render/stack.mjs';
@@ -9,6 +9,14 @@ import { renderStack } from './render/stack.mjs';
 const USER = 'Nurzhigit97';
 // utm_source=github — переходы из профиля видны в аналитике админки
 const PORTFOLIO = 'https://nurzhigit-portfolio.web.app/?utm_source=github';
+// Резюме: PDF из Firestore (вкладка «Резюме» в админке портфолио) копируется в assets/cv/.
+// Ссылка ведёт на страницу файла в репозитории — GitHub показывает PDF и кнопку скачивания.
+const CV_DIR = 'assets/cv';
+const CV = [
+  { id: 'resume-en', label: 'Download CV', file: 'Nurzhigit_Shaidiev_Flutter_CV.pdf' },
+  { id: 'resume-ru', label: 'Резюме RU', file: 'Nurzhigit_Shaidiev_Flutter_CV_RU.pdf' },
+];
+const cvUrl = (file) => `https://github.com/${USER}/${USER}/blob/main/${CV_DIR}/${file}`;
 
 const HEADER = {
   name: 'Nurzhigit Shaidiev',
@@ -74,7 +82,7 @@ const streak = (theme) =>
 const trophies = (theme) =>
   `https://github-trophies.vercel.app/?username=${USER}&theme=${theme}&no-frame=true&no-bg=true&margin-w=6&row=1&column=7`;
 
-function readme({ skills }) {
+function readme({ skills }, cvs) {
   const updated = new Date().toISOString().slice(0, 10);
 
   return `<div align="center">
@@ -85,6 +93,7 @@ ${badge('Portfolio', '0d1117', 'googlechrome', PORTFOLIO)}
 ${badge('Telegram', '2AABEE', 'telegram', 'https://t.me/nndev97')}
 ${badge('LinkedIn', '0A66C2', 'linkedin', 'https://www.linkedin.com/in/nurzhigit97/')}
 ${badge('Email', 'EA4335', 'gmail', 'mailto:shaidievn@gmail.com')}
+${cvs.map((cv) => badge(cv.label, 'B30B00', 'adobeacrobatreader', cvUrl(cv.file))).join('\n')}
 
 </div>
 
@@ -120,5 +129,13 @@ for (const [theme, t] of Object.entries(THEMES)) {
   writeFileSync(`assets/header-${theme}.svg`, renderHeader(t, HEADER));
   writeFileSync(`assets/stack-${theme}.svg`, renderStack(t, content));
 }
-writeFileSync('README.md', readme(content));
-console.log('✓ README и 4 SVG из Firestore');
+mkdirSync(CV_DIR, { recursive: true });
+const cvs = [];
+for (const cv of CV) {
+  const file = await loadFile(cv.id);
+  if (!file) continue; // не загружено в админке — без кнопки
+  writeFileSync(`${CV_DIR}/${cv.file}`, file.bytes);
+  cvs.push(cv);
+}
+writeFileSync('README.md', readme(content, cvs));
+console.log(`✓ README, 4 SVG и ${cvs.length} PDF резюме из Firestore`);

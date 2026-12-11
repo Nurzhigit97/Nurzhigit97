@@ -6,6 +6,8 @@
 <a href="https://t.me/nndev97"><img src="https://img.shields.io/badge/Telegram-2AABEE?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram"></a>
 <a href="https://www.linkedin.com/in/nurzhigit97/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
 <a href="mailto:shaidievn@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
+<a href="https://github.com/Nurzhigit97/Nurzhigit97/blob/main/assets/cv/Nurzhigit_Shaidiev_Flutter_CV.pdf"><img src="https://img.shields.io/badge/Download%20CV-B30B00?style=for-the-badge&logo=adobeacrobatreader&logoColor=white" alt="Download CV"></a>
+<a href="https://github.com/Nurzhigit97/Nurzhigit97/blob/main/assets/cv/Nurzhigit_Shaidiev_Flutter_CV_RU.pdf"><img src="https://img.shields.io/badge/%D0%A0%D0%B5%D0%B7%D1%8E%D0%BC%D0%B5%20RU-B30B00?style=for-the-badge&logo=adobeacrobatreader&logoColor=white" alt="Резюме RU"></a>
 
 </div>
 

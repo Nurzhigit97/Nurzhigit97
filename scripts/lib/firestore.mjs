@@ -32,3 +32,12 @@ export async function loadContent() {
 
 /** Текст из базы: строка или { ru, en, ky } — для профиля берём английский */
 export const en = (value) => (value && typeof value === 'object' ? (value.en ?? value.ru ?? '') : (value ?? ''));
+
+/** Файл из коллекции files (резюме PDF): { name, bytes } или null, если его нет. */
+export async function loadFile(id) {
+  const res = await fetch(`${BASE}/files/${id}?key=${API_KEY}`);
+  if (res.status === 404) return null;
+  if (!res.ok) throw new Error(`Firestore files/${id}: ${res.status} ${await res.text()}`);
+  const { fields } = await res.json();
+  return { name: fields.name.stringValue, bytes: Buffer.from(fields.data.bytesValue, 'base64') };
+}
