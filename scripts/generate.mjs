@@ -16,6 +16,8 @@ const CV = [
   { id: 'resume-en', label: 'Download CV', file: 'Nurzhigit_Shaidiev_Flutter_CV.pdf' },
   { id: 'resume-ru', label: 'Резюме RU', file: 'Nurzhigit_Shaidiev_Flutter_CV_RU.pdf' },
 ];
+// Иконка «скачать» (стрелка вниз) — своя: в simple-icons нет нейтральной иконки документа.
+const DOWNLOAD_ICON = encodeURIComponent('data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSJ3aGl0ZSIgc3Ryb2tlLXdpZHRoPSIyLjQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI+PHBhdGggZD0iTTEyIDN2MTJtLTUtNSA1IDUgNS01TTUgMjFoMTQiLz48L3N2Zz4=');
 const cvUrl = (file) => `https://github.com/${USER}/${USER}/blob/main/${CV_DIR}/${file}`;
 
 const HEADER = {
@@ -93,7 +95,7 @@ ${badge('Portfolio', '0d1117', 'googlechrome', PORTFOLIO)}
 ${badge('Telegram', '2AABEE', 'telegram', 'https://t.me/nndev97')}
 ${badge('LinkedIn', '0A66C2', 'linkedin', 'https://www.linkedin.com/in/nurzhigit97/')}
 ${badge('Email', 'EA4335', 'gmail', 'mailto:shaidievn@gmail.com')}
-${cvs.map((cv) => badge(cv.label, 'B30B00', 'adobeacrobatreader', cvUrl(cv.file))).join('\n')}
+${cvs.map((cv) => badge(cv.label, 'B30B00', DOWNLOAD_ICON, cvUrl(cv.file))).join('\n')}
 
 </div>
 
