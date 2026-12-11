@@ -44,7 +44,9 @@ const still = (html, anchor) => `<a href="#${anchor}">${html}</a>`;
 
 // <picture> пишем в одну строку: многострочный внутри <a> GitHub разрывает,
 // и ссылка теряется (картинка открывается в новой вкладке).
-const picture = (name, alt, width) => `<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/${name}-dark.svg"><img src="./assets/${name}-light.svg" alt="${alt}"${width ? ` width="${width}"` : ''}></picture>`;
+// На узком экране (телефон) — отдельная раскладка *-mobile-*: первая подходящая <source> побеждает.
+const MOBILE = '(max-width: 600px)';
+const picture = (name, alt, width) => `<picture><source media="${MOBILE} and (prefers-color-scheme: dark)" srcset="./assets/${name}-mobile-dark.svg"><source media="${MOBILE}" srcset="./assets/${name}-mobile-light.svg"><source media="(prefers-color-scheme: dark)" srcset="./assets/${name}-dark.svg"><img src="./assets/${name}-light.svg" alt="${alt}"${width ? ` width="${width}"` : ''}></picture>`;
 
 const badge = (label, color, logo, url) =>
   `<a href="${url}"><img src="https://img.shields.io/badge/${encodeURIComponent(label)}-${color}?style=for-the-badge&logo=${logo}&logoColor=white" alt="${label}"></a>`;
@@ -78,11 +80,12 @@ function stackBadges(skills) {
 }
 
 // Внешние карточки статистики: тёмная и светлая версии через <picture>.
-const themed = (dark, light, alt, width) => `<picture><source media="(prefers-color-scheme: dark)" srcset="${dark}"><img src="${light}" alt="${alt}"${width ? ` width="${width}"` : ''}></picture>`;
+// mobile = [тёмная, светлая] для узкого экрана (необязательно)
+const themed = (dark, light, alt, mobile) => `<picture>${mobile ? `<source media="${MOBILE} and (prefers-color-scheme: dark)" srcset="${mobile[0]}"><source media="${MOBILE}" srcset="${mobile[1]}">` : ''}<source media="(prefers-color-scheme: dark)" srcset="${dark}"><img src="${light}" alt="${alt}"></picture>`;
 const streak = (theme) =>
   `https://streak-stats.demolab.com/?user=${USER}&theme=${theme}&hide_border=true&date_format=M%20j%5B%2C%20Y%5D`;
-const trophies = (theme) =>
-  `https://github-trophies.vercel.app/?username=${USER}&theme=${theme}&no-frame=true&no-bg=true&margin-w=6&row=1&column=7`;
+const trophies = (theme, column = 7) =>
+  `https://github-trophies.vercel.app/?username=${USER}&theme=${theme}&no-frame=true&no-bg=true&margin-w=6&row=${Math.ceil(7 / column)}&column=${column}`;
 
 function readme({ skills }, cvs) {
   const updated = new Date().toISOString().slice(0, 10);
@@ -111,7 +114,7 @@ ${still(themed(streak('dark'), streak('default'), 'GitHub streak stats'), '-gith
 
 <div align="center">
 
-${still(themed(trophies('onedark'), trophies('flat'), 'GitHub trophies'), '-github-trophies')}
+${still(themed(trophies('onedark'), trophies('flat'), 'GitHub trophies', [trophies('onedark', 4), trophies('flat', 4)]), '-github-trophies')}
 
 </div>
 
@@ -130,6 +133,8 @@ mkdirSync('assets', { recursive: true });
 for (const [theme, t] of Object.entries(THEMES)) {
   writeFileSync(`assets/header-${theme}.svg`, renderHeader(t, HEADER));
   writeFileSync(`assets/stack-${theme}.svg`, renderStack(t, content));
+  writeFileSync(`assets/header-mobile-${theme}.svg`, renderHeader(t, HEADER, 'narrow'));
+  writeFileSync(`assets/stack-mobile-${theme}.svg`, renderStack(t, content, 'narrow'));
 }
 mkdirSync(CV_DIR, { recursive: true });
 const cvs = [];
@@ -140,4 +145,4 @@ for (const cv of CV) {
   cvs.push(cv);
 }
 writeFileSync('README.md', readme(content, cvs));
-console.log(`✓ README, 4 SVG и ${cvs.length} PDF резюме из Firestore`);
+console.log(`✓ README, 8 SVG и ${cvs.length} PDF резюме из Firestore`);
