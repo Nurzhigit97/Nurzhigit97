@@ -42,10 +42,9 @@ const EXPERIENCE = [
 // новая вкладка не открывается, страница остаётся на месте.
 const still = (html, anchor) => `<a href="#${anchor}">${html}</a>`;
 
-const picture = (name, alt, width) => `<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/${name}-dark.svg">
-  <img src="./assets/${name}-light.svg" alt="${alt}"${width ? ` width="${width}"` : ''}>
-</picture>`;
+// <picture> пишем в одну строку: многострочный внутри <a> GitHub разрывает,
+// и ссылка теряется (картинка открывается в новой вкладке).
+const picture = (name, alt, width) => `<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/${name}-dark.svg"><img src="./assets/${name}-light.svg" alt="${alt}"${width ? ` width="${width}"` : ''}></picture>`;
 
 const badge = (label, color, logo, url) =>
   `<a href="${url}"><img src="https://img.shields.io/badge/${encodeURIComponent(label)}-${color}?style=for-the-badge&logo=${logo}&logoColor=white" alt="${label}"></a>`;
@@ -79,28 +78,13 @@ function stackBadges(skills) {
 }
 
 // Внешние карточки статистики: тёмная и светлая версии через <picture>.
-const themed = (dark, light, alt, width) => `<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="${dark}">
-  <img src="${light}" alt="${alt}"${width ? ` width="${width}"` : ''}>
-</picture>`;
+const themed = (dark, light, alt, width) => `<picture><source media="(prefers-color-scheme: dark)" srcset="${dark}"><img src="${light}" alt="${alt}"${width ? ` width="${width}"` : ''}></picture>`;
 const streak = (theme) =>
   `https://streak-stats.demolab.com/?user=${USER}&theme=${theme}&hide_border=true&date_format=M%20j%5B%2C%20Y%5D`;
 const trophies = (theme) =>
   `https://github-trophies.vercel.app/?username=${USER}&theme=${theme}&no-frame=true&no-bg=true&margin-w=6&row=1&column=7`;
 
-function projectLink(p) {
-  const store = (p.links ?? []).find((l) => l.type === 'web') ?? (p.links ?? [])[0];
-  return store?.url ?? `${PORTFOLIO}#projects`;
-}
-
-function readme({ projects, skills }) {
-  const cards = projects.map(
-    (p) => `<a href="${projectLink(p)}">${picture(`project-${p.id}`, en(p.title), '100%')}</a>`,
-  );
-  const rows = [];
-  for (let i = 0; i < cards.length; i += 2) {
-    rows.push(`<tr>\n<td width="50%" valign="top">\n\n${cards[i]}\n\n</td>\n<td width="50%" valign="top">\n\n${cards[i + 1] ?? ''}\n\n</td>\n</tr>`);
-  }
+function readme({ skills }) {
   const updated = new Date().toISOString().slice(0, 10);
 
   return `<div align="center">
@@ -130,14 +114,6 @@ ${still(themed(trophies('onedark'), trophies('flat'), 'GitHub trophies'), '-gith
 
 </div>
 
-## 📱 Projects
-
-<table>
-${rows.join('\n')}
-</table>
-
-<sub>Click a card to open the app or website · more details, screenshots and store links in the <a href="${PORTFOLIO}#projects">portfolio</a>.</sub>
-
 ## 💻 Tech Stack
 
 <p>${stackBadges(skills)}</p>
@@ -154,12 +130,9 @@ ${EXPERIENCE.map(([c, p, w]) => `| **${c}** | ${p} | ${w} |`).join('\n')}
 
 ## 🐍 Contributions
 
-${still(`<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/${REPO}/output/snake-dark.svg">
-  <img src="https://raw.githubusercontent.com/${REPO}/output/snake-light.svg" alt="Contribution graph eaten by a snake">
-</picture>`, '-contributions')}
+${still(`<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/${REPO}/output/snake-dark.svg"><img src="https://raw.githubusercontent.com/${REPO}/output/snake-light.svg" alt="Contribution graph eaten by a snake"></picture>`, '-contributions')}
 
-<div align="center"><sub>Projects and stack are synced daily from my portfolio database · updated ${updated}</sub></div>
+<div align="center"><sub>Stack is synced daily from my portfolio database · updated ${updated}</sub></div>
 `;
 }
 
