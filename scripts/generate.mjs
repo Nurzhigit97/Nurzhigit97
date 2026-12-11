@@ -37,6 +37,10 @@ const EXPERIENCE = [
   ['Sanarip Dolboor', 'Apr 2023 — Aug 2023', 'UI development, bug fixing, Agile team'],
 ];
 
+// GitHub делает каждую картинку вне ссылки кликабельной (открывает её в новой вкладке).
+// Обёртка в <a> без href отключает это: картинка остаётся, перехода нет.
+const still = (html) => `<a>${html}</a>`;
+
 const picture = (name, alt, width) => `<picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/${name}-dark.svg">
   <img src="./assets/${name}-light.svg" alt="${alt}"${width ? ` width="${width}"` : ''}>
@@ -63,7 +67,7 @@ const PLATFORM_BADGES = [
 ];
 
 const stackBadge = (label, color, logo) =>
-  `<img src="https://img.shields.io/badge/${encodeURIComponent(label)}-${color}?style=for-the-badge&logo=${logo}&logoColor=white" alt="${label}">`;
+  `<a><img src="https://img.shields.io/badge/${encodeURIComponent(label)}-${color}?style=for-the-badge&logo=${logo}&logoColor=white" alt="${label}"></a>`;
 
 function stackBadges(skills) {
   const names = new Set(skills.map((s) => en(s.name)));
@@ -113,7 +117,7 @@ ${badge('Email', 'EA4335', 'gmail', 'mailto:shaidievn@gmail.com')}
 
 <div align="center">
 
-${themed(streak('dark'), streak('default'), 'GitHub streak stats')}
+${still(themed(streak('dark'), streak('default'), 'GitHub streak stats'))}
 
 </div>
 
@@ -121,7 +125,7 @@ ${themed(streak('dark'), streak('default'), 'GitHub streak stats')}
 
 <div align="center">
 
-${themed(trophies('onedark'), trophies('flat'), 'GitHub trophies')}
+${still(themed(trophies('onedark'), trophies('flat'), 'GitHub trophies'))}
 
 </div>
 
@@ -137,7 +141,7 @@ ${rows.join('\n')}
 
 <p>${stackBadges(skills)}</p>
 
-${picture('stack', 'Tech stack')}
+${still(picture('stack', 'Tech stack'))}
 
 ## 💼 Experience
 
@@ -149,10 +153,10 @@ ${EXPERIENCE.map(([c, p, w]) => `| **${c}** | ${p} | ${w} |`).join('\n')}
 
 ## 🐍 Contributions
 
-${`<picture>
+${still(`<picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/${REPO}/output/snake-dark.svg">
   <img src="https://raw.githubusercontent.com/${REPO}/output/snake-light.svg" alt="Contribution graph eaten by a snake">
-</picture>`}
+</picture>`)}
 
 <div align="center"><sub>Projects and stack are synced daily from my portfolio database · updated ${updated}</sub></div>
 `;
