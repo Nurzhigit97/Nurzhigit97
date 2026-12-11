@@ -8,7 +8,6 @@ import { renderProjectCard } from './render/project-card.mjs';
 import { renderStack } from './render/stack.mjs';
 
 const USER = 'Nurzhigit97';
-const REPO = process.env.GITHUB_REPOSITORY || `${USER}/${USER}`;
 // utm_source=github — переходы из профиля видны в аналитике админки
 const PORTFOLIO = 'https://nurzhigit-portfolio.web.app/?utm_source=github';
 
@@ -28,14 +27,6 @@ const HEADER = {
     ['3', 'apps in stores'],
   ],
 };
-
-const EXPERIENCE = [
-  ['StartSoft', 'Feb 2026 — now', 'WorkUp (B2B platform) and Skynet Telecom (16,000+ users)'],
-  ['Remotion IT', 'Jun 2025 — Feb 2026', 'OKUPro EdTech app: MVP in 13 days, 20,000+ users'],
-  ['TexFlow', 'Oct 2024 — Mar 2025', 'Startup app: complex forms, closed testing in Google Play'],
-  ['Hello IT', 'Oct 2023 — Aug 2024', 'Commercial Flutter apps for clients'],
-  ['Sanarip Dolboor', 'Apr 2023 — Aug 2023', 'UI development, bug fixing, Agile team'],
-];
 
 // GitHub делает каждую картинку вне ссылки кликабельной (открывает её в новой вкладке).
 // <a> без href GitHub выкидывает, поэтому ведём на якорь своего же раздела:
@@ -119,18 +110,6 @@ ${still(themed(trophies('onedark'), trophies('flat'), 'GitHub trophies'), '-gith
 <p>${stackBadges(skills)}</p>
 
 ${still(picture('stack', 'Tech stack'), '-tech-stack')}
-
-## 💼 Experience
-
-| Company | Period | What I did |
-| --- | --- | --- |
-${EXPERIENCE.map(([c, p, w]) => `| **${c}** | ${p} | ${w} |`).join('\n')}
-
-🎓 Kyrgyz National University named after J. Balasagyn — Software Engineering, 2019–2023
-
-## 🐍 Contributions
-
-${still(`<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/${REPO}/output/snake-dark.svg"><img src="https://raw.githubusercontent.com/${REPO}/output/snake-light.svg" alt="Contribution graph eaten by a snake"></picture>`, '-contributions')}
 
 <div align="center"><sub>Stack is synced daily from my portfolio database · updated ${updated}</sub></div>
 `;

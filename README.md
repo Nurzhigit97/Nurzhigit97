@@ -31,20 +31,4 @@
 
 <a href="#-tech-stack"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stack-dark.svg"><img src="./assets/stack-light.svg" alt="Tech stack"></picture></a>
 
-## 💼 Experience
-
-| Company | Period | What I did |
-| --- | --- | --- |
-| **StartSoft** | Feb 2026 — now | WorkUp (B2B platform) and Skynet Telecom (16,000+ users) |
-| **Remotion IT** | Jun 2025 — Feb 2026 | OKUPro EdTech app: MVP in 13 days, 20,000+ users |
-| **TexFlow** | Oct 2024 — Mar 2025 | Startup app: complex forms, closed testing in Google Play |
-| **Hello IT** | Oct 2023 — Aug 2024 | Commercial Flutter apps for clients |
-| **Sanarip Dolboor** | Apr 2023 — Aug 2023 | UI development, bug fixing, Agile team |
-
-🎓 Kyrgyz National University named after J. Balasagyn — Software Engineering, 2019–2023
-
-## 🐍 Contributions
-
-<a href="#-contributions"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Nurzhigit97/Nurzhigit97/output/snake-dark.svg"><img src="https://raw.githubusercontent.com/Nurzhigit97/Nurzhigit97/output/snake-light.svg" alt="Contribution graph eaten by a snake"></picture></a>
-
 <div align="center"><sub>Stack is synced daily from my portfolio database · updated 2026-12-11</sub></div>
