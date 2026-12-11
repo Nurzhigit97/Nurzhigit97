@@ -8,6 +8,7 @@ import { renderProjectCard } from './render/project-card.mjs';
 import { renderStack } from './render/stack.mjs';
 
 const USER = 'Nurzhigit97';
+const REPO = process.env.GITHUB_REPOSITORY || `${USER}/${USER}`;
 // utm_source=github — переходы из профиля видны в аналитике админки
 const PORTFOLIO = 'https://nurzhigit-portfolio.web.app/?utm_source=github';
 
@@ -93,8 +94,8 @@ ${EXPERIENCE.map(([c, p, w]) => `| **${c}** | ${p} | ${w} |`).join('\n')}
 ## 🐍 Contributions
 
 ${`<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/${USER}/${USER}/output/snake-dark.svg">
-  <img src="https://raw.githubusercontent.com/${USER}/${USER}/output/snake-light.svg" alt="Contribution graph eaten by a snake">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/${REPO}/output/snake-dark.svg">
+  <img src="https://raw.githubusercontent.com/${REPO}/output/snake-light.svg" alt="Contribution graph eaten by a snake">
 </picture>`}
 
 <div align="center"><sub>Projects and stack are synced daily from my portfolio database · updated ${updated}</sub></div>
