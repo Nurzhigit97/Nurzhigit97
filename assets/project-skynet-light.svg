@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="252" viewBox="0 0 440 252" role="img" aria-label="Skynet Telecom">
+  <title>Skynet Telecom — An internet provider&#39;s app for subscribers: balance and plans, payments, trust payment, support requests, news and notifications.</title>
+  <style>
+  text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
+  @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+</style>
+  <defs><linearGradient id="edge" x1="0" x2="1" spreadMethod="reflect">
+    <stop offset="0" stop-color="#1a7f5a"/><stop offset=".5" stop-color="#0969da"/><stop offset="1" stop-color="#1a7f5a"/>
+    <animateTransform attributeName="gradientTransform" type="translate" values="0 0;1 0;0 0" dur="6s" repeatCount="indefinite"/>
+  </linearGradient></defs>
+  <rect x=".5" y=".5" width="439" height="251" rx="14" fill="#f6f8fa" stroke="#d0d7de"/>
+  <rect x="1" y="1" width="438" height="3" rx="1.5" fill="url(#edge)"/>
+  <text x="22" y="46" font-size="20" font-weight="800" fill="#1f2328">Skynet Telecom</text><rect x="304.4" y="28" width="113.6" height="24" rx="12" fill="#1a7f5a" fill-opacity=".14" stroke="#1a7f5a" stroke-opacity=".5"/>
+          <text x="314.4" y="44" font-size="12" font-weight="700" fill="#1a7f5a">16,000+ users</text><text x="22" y="72" font-size="12" font-weight="600" fill="#1a7f5a">Mobile · Support &amp; development<tspan fill="#59636e" font-weight="400">  ·  since February 2026</tspan></text><text x="22" y="98" font-size="13" fill="#59636e">An internet provider&#39;s app for subscribers: balance and</text><text x="22" y="117" font-size="13" fill="#59636e">plans, payments, trust payment, support requests, news</text><text x="22" y="136" font-size="13" fill="#59636e">and notifications.</text>
+  <g transform="translate(0 161)"><g>
+      <rect x="22" y="0" width="60.665" height="23.5" rx="6" fill="#eaeef2"/>
+      <text x="31" y="15.89" font-size="11.5" fill="#1f2328">Flutter</text>
+    </g><g>
+      <rect x="88.66499999999999" y="0" width="42.38" height="23.5" rx="6" fill="#eaeef2"/>
+      <text x="97.66499999999999" y="15.89" font-size="11.5" fill="#1f2328">BLoC</text>
+    </g><g>
+      <rect x="137.045" y="0" width="78.95" height="23.5" rx="6" fill="#eaeef2"/>
+      <text x="146.045" y="15.89" font-size="11.5" fill="#1f2328">injectable</text>
+    </g><g>
+      <rect x="221.995" y="0" width="60.665" height="23.5" rx="6" fill="#eaeef2"/>
+      <text x="230.995" y="15.89" font-size="11.5" fill="#1f2328">freezed</text>
+    </g><g>
+      <rect x="288.65999999999997" y="0" width="66.76" height="23.5" rx="6" fill="#eaeef2"/>
+      <text x="297.65999999999997" y="15.89" font-size="11.5" fill="#1f2328">Firebase</text>
+    </g><g>
+      <rect x="361.41999999999996" y="0" width="54.57" height="23.5" rx="6" fill="#eaeef2"/>
+      <text x="370.41999999999996" y="15.89" font-size="11.5" fill="#1f2328">ML Kit</text>
+    </g><g>
+      <rect x="22" y="29.5" width="72.855" height="23.5" rx="6" fill="#eaeef2"/>
+      <text x="31" y="45.39" font-size="11.5" fill="#1f2328">Shorebird</text>
+    </g></g>
+  <text x="22" y="232" font-size="11.5" fill="#59636e">Available on  <tspan fill="#1f2328" font-weight="600">App Store  ·  Google Play</tspan></text>
+</svg>

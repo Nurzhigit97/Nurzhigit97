@@ -1,0 +1,130 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="249" viewBox="0 0 900 249" role="img" aria-label="Tech stack">
+  <title>Tech stack: Flutter, Dart, BLoC / Cubit, Provider, auto_route, go_router, get_it, injectable, freezed, Dio, Retrofit, Hive, Method channels, Firebase Push, Analytics + Crashlytics, Shorebird, Deep links, WebSocket, ML Kit, Maps, Markdown, LaTeX, Live Activities, Flavors, Store publishing, Clean Architecture, Unit tests, Integration tests, Mason, Git, GitLab, Jira, Figma, Scrum / Kanban</title>
+  <style>
+  text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
+  @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+</style>
+  <clipPath id="card"><rect width="900" height="249" rx="14"/></clipPath>
+  <rect x=".5" y=".5" width="899" height="248" rx="14" fill="#f6f8fa" stroke="#d0d7de"/>
+  <g>
+        <circle cx="29" cy="37" r="5" fill="#1a7f5a"/>
+        <text x="42" y="42" font-size="14" font-weight="700" fill="#1f2328">Mobile</text>
+        <text x="42" y="60" font-size="11" fill="#59636e">13 technologies</text>
+      </g><g>
+      <rect x="214" y="24" width="64.375" height="24.5" rx="6" fill="#eaeef2" stroke="#1a7f5a" stroke-opacity=".45"/>
+      <text x="223" y="40.75" font-size="12.5" fill="#1f2328">Flutter</text>
+    </g><g>
+      <rect x="284.375" y="24" width="44.5" height="24.5" rx="6" fill="#eaeef2" stroke="#1a7f5a" stroke-opacity=".45"/>
+      <text x="293.375" y="40.75" font-size="12.5" fill="#1f2328">Dart</text>
+    </g><g>
+      <rect x="334.875" y="24" width="97.5" height="24.5" rx="6" fill="#eaeef2" stroke="#1a7f5a" stroke-opacity=".45"/>
+      <text x="343.875" y="40.75" font-size="12.5" fill="#1f2328">BLoC / Cubit</text>
+    </g><g>
+      <rect x="438.375" y="24" width="71" height="24.5" rx="6" fill="#eaeef2" stroke="#1a7f5a" stroke-opacity=".45"/>
+      <text x="447.375" y="40.75" font-size="12.5" fill="#1f2328">Provider</text>
+    </g><g>
+      <rect x="515.375" y="24" width="84.25" height="24.5" rx="6" fill="#eaeef2" stroke="#1a7f5a" stroke-opacity=".45"/>
+      <text x="524.375" y="40.75" font-size="12.5" fill="#1f2328">auto_route</text>
+    </g><g>
+      <rect x="605.625" y="24" width="77.625" height="24.5" rx="6" fill="#eaeef2" stroke="#1a7f5a" stroke-opacity=".45"/>
+      <text x="614.625" y="40.75" font-size="12.5" fill="#1f2328">go_router</text>
+    </g><g>
+      <rect x="689.25" y="24" width="57.75" height="24.5" rx="6" fill="#eaeef2" stroke="#1a7f5a" stroke-opacity=".45"/>
+      <text x="698.25" y="40.75" font-size="12.5" fill="#1f2328">get_it</text>
+    </g><g>
+      <rect x="753" y="24" width="84.25" height="24.5" rx="6" fill="#eaeef2" stroke="#1a7f5a" stroke-opacity=".45"/>
+      <text x="762" y="40.75" font-size="12.5" fill="#1f2328">injectable</text>
+    </g><g>
+      <rect x="214" y="54.5" width="64.375" height="24.5" rx="6" fill="#eaeef2" stroke="#1a7f5a" stroke-opacity=".45"/>
+      <text x="223" y="71.25" font-size="12.5" fill="#1f2328">freezed</text>
+    </g><g>
+      <rect x="284.375" y="54.5" width="37.875" height="24.5" rx="6" fill="#eaeef2" stroke="#1a7f5a" stroke-opacity=".45"/>
+      <text x="293.375" y="71.25" font-size="12.5" fill="#1f2328">Dio</text>
+    </g><g>
+      <rect x="328.25" y="54.5" width="71" height="24.5" rx="6" fill="#eaeef2" stroke="#1a7f5a" stroke-opacity=".45"/>
+      <text x="337.25" y="71.25" font-size="12.5" fill="#1f2328">Retrofit</text>
+    </g><g>
+      <rect x="405.25" y="54.5" width="44.5" height="24.5" rx="6" fill="#eaeef2" stroke="#1a7f5a" stroke-opacity=".45"/>
+      <text x="414.25" y="71.25" font-size="12.5" fill="#1f2328">Hive</text>
+    </g><g>
+      <rect x="455.75" y="54.5" width="117.375" height="24.5" rx="6" fill="#eaeef2" stroke="#1a7f5a" stroke-opacity=".45"/>
+      <text x="464.75" y="71.25" font-size="12.5" fill="#1f2328">Method channels</text>
+    </g><g>
+        <circle cx="29" cy="110" r="5" fill="#0969da"/>
+        <text x="42" y="115" font-size="14" font-weight="700" fill="#1f2328">Platform</text>
+        <text x="42" y="133" font-size="11" fill="#59636e">12 technologies</text>
+      </g><g>
+      <rect x="214" y="97" width="104.125" height="24.5" rx="6" fill="#eaeef2" stroke="#0969da" stroke-opacity=".45"/>
+      <text x="223" y="113.75" font-size="12.5" fill="#1f2328">Firebase Push</text>
+    </g><g>
+      <rect x="324.125" y="97" width="170.375" height="24.5" rx="6" fill="#eaeef2" stroke="#0969da" stroke-opacity=".45"/>
+      <text x="333.125" y="113.75" font-size="12.5" fill="#1f2328">Analytics + Crashlytics</text>
+    </g><g>
+      <rect x="500.5" y="97" width="77.625" height="24.5" rx="6" fill="#eaeef2" stroke="#0969da" stroke-opacity=".45"/>
+      <text x="509.5" y="113.75" font-size="12.5" fill="#1f2328">Shorebird</text>
+    </g><g>
+      <rect x="584.125" y="97" width="84.25" height="24.5" rx="6" fill="#eaeef2" stroke="#0969da" stroke-opacity=".45"/>
+      <text x="593.125" y="113.75" font-size="12.5" fill="#1f2328">Deep links</text>
+    </g><g>
+      <rect x="674.375" y="97" width="77.625" height="24.5" rx="6" fill="#eaeef2" stroke="#0969da" stroke-opacity=".45"/>
+      <text x="683.375" y="113.75" font-size="12.5" fill="#1f2328">WebSocket</text>
+    </g><g>
+      <rect x="758" y="97" width="57.75" height="24.5" rx="6" fill="#eaeef2" stroke="#0969da" stroke-opacity=".45"/>
+      <text x="767" y="113.75" font-size="12.5" fill="#1f2328">ML Kit</text>
+    </g><g>
+      <rect x="821.75" y="97" width="44.5" height="24.5" rx="6" fill="#eaeef2" stroke="#0969da" stroke-opacity=".45"/>
+      <text x="830.75" y="113.75" font-size="12.5" fill="#1f2328">Maps</text>
+    </g><g>
+      <rect x="214" y="127.5" width="71" height="24.5" rx="6" fill="#eaeef2" stroke="#0969da" stroke-opacity=".45"/>
+      <text x="223" y="144.25" font-size="12.5" fill="#1f2328">Markdown</text>
+    </g><g>
+      <rect x="291" y="127.5" width="51.125" height="24.5" rx="6" fill="#eaeef2" stroke="#0969da" stroke-opacity=".45"/>
+      <text x="300" y="144.25" font-size="12.5" fill="#1f2328">LaTeX</text>
+    </g><g>
+      <rect x="348.125" y="127.5" width="117.375" height="24.5" rx="6" fill="#eaeef2" stroke="#0969da" stroke-opacity=".45"/>
+      <text x="357.125" y="144.25" font-size="12.5" fill="#1f2328">Live Activities</text>
+    </g><g>
+      <rect x="471.5" y="127.5" width="64.375" height="24.5" rx="6" fill="#eaeef2" stroke="#0969da" stroke-opacity=".45"/>
+      <text x="480.5" y="144.25" font-size="12.5" fill="#1f2328">Flavors</text>
+    </g><g>
+      <rect x="541.875" y="127.5" width="124" height="24.5" rx="6" fill="#eaeef2" stroke="#0969da" stroke-opacity=".45"/>
+      <text x="550.875" y="144.25" font-size="12.5" fill="#1f2328">Store publishing</text>
+    </g><g>
+        <circle cx="29" cy="183" r="5" fill="#8250df"/>
+        <text x="42" y="188" font-size="14" font-weight="700" fill="#1f2328">Quality &amp; process</text>
+        <text x="42" y="206" font-size="11" fill="#59636e">9 technologies</text>
+      </g><g>
+      <rect x="214" y="170" width="137.25" height="24.5" rx="6" fill="#eaeef2" stroke="#8250df" stroke-opacity=".45"/>
+      <text x="223" y="186.75" font-size="12.5" fill="#1f2328">Clean Architecture</text>
+    </g><g>
+      <rect x="357.25" y="170" width="84.25" height="24.5" rx="6" fill="#eaeef2" stroke="#8250df" stroke-opacity=".45"/>
+      <text x="366.25" y="186.75" font-size="12.5" fill="#1f2328">Unit tests</text>
+    </g><g>
+      <rect x="447.5" y="170" width="130.625" height="24.5" rx="6" fill="#eaeef2" stroke="#8250df" stroke-opacity=".45"/>
+      <text x="456.5" y="186.75" font-size="12.5" fill="#1f2328">Integration tests</text>
+    </g><g>
+      <rect x="584.125" y="170" width="51.125" height="24.5" rx="6" fill="#eaeef2" stroke="#8250df" stroke-opacity=".45"/>
+      <text x="593.125" y="186.75" font-size="12.5" fill="#1f2328">Mason</text>
+    </g><g>
+      <rect x="641.25" y="170" width="37.875" height="24.5" rx="6" fill="#eaeef2" stroke="#8250df" stroke-opacity=".45"/>
+      <text x="650.25" y="186.75" font-size="12.5" fill="#1f2328">Git</text>
+    </g><g>
+      <rect x="685.125" y="170" width="57.75" height="24.5" rx="6" fill="#eaeef2" stroke="#8250df" stroke-opacity=".45"/>
+      <text x="694.125" y="186.75" font-size="12.5" fill="#1f2328">GitLab</text>
+    </g><g>
+      <rect x="748.875" y="170" width="44.5" height="24.5" rx="6" fill="#eaeef2" stroke="#8250df" stroke-opacity=".45"/>
+      <text x="757.875" y="186.75" font-size="12.5" fill="#1f2328">Jira</text>
+    </g><g>
+      <rect x="799.375" y="170" width="51.125" height="24.5" rx="6" fill="#eaeef2" stroke="#8250df" stroke-opacity=".45"/>
+      <text x="808.375" y="186.75" font-size="12.5" fill="#1f2328">Figma</text>
+    </g><g>
+      <rect x="214" y="200.5" width="110.75" height="24.5" rx="6" fill="#eaeef2" stroke="#8250df" stroke-opacity=".45"/>
+      <text x="223" y="217.25" font-size="12.5" fill="#1f2328">Scrum / Kanban</text>
+    </g>
+  <g clip-path="url(#card)"><defs><linearGradient id="shine" x1="0" x2="1">
+      <stop offset="0" stop-color="#1a7f5a" stop-opacity="0"/><stop offset=".5" stop-color="#1a7f5a" stop-opacity=".09"/><stop offset="1" stop-color="#1a7f5a" stop-opacity="0"/>
+    </linearGradient></defs>
+    <rect y="0" width="300" height="249" fill="url(#shine)" x="-900">
+      <animate attributeName="x" values="-900;-900;900" keyTimes="0;.6;1" dur="7s" repeatCount="indefinite"/>
+    </rect></g>
+</svg>
