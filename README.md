@@ -55,37 +55,6 @@
 
 <sub>Click a card to open the app or website · more details, screenshots and store links in the <a href="https://nurzhigit-portfolio.web.app/?utm_source=github#projects">portfolio</a>.</sub>
 
-## 💻 Tech Stack
-
-<img src="https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white" alt="Flutter">
-<img src="https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white" alt="Dart">
-<img src="https://img.shields.io/badge/Firebase-DD2C00?style=for-the-badge&logo=firebase&logoColor=white" alt="Firebase">
-<img src="https://img.shields.io/badge/Hive-FFA000?style=for-the-badge&logo=hive&logoColor=white" alt="Hive">
-<img src="https://img.shields.io/badge/Shorebird-0F172A?style=for-the-badge&logo=flutter&logoColor=white" alt="Shorebird">
-<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git">
-<img src="https://img.shields.io/badge/GitLab-FC6D26?style=for-the-badge&logo=gitlab&logoColor=white" alt="GitLab">
-<img src="https://img.shields.io/badge/Jira-0052CC?style=for-the-badge&logo=jira&logoColor=white" alt="Jira">
-<img src="https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white" alt="Figma">
-<img src="https://img.shields.io/badge/iOS-000000?style=for-the-badge&logo=apple&logoColor=white" alt="iOS">
-<img src="https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white" alt="Android">
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/stack-dark.svg">
-  <img src="./assets/stack-light.svg" alt="Tech stack">
-</picture>
-
-## 💼 Experience
-
-| Company | Period | What I did |
-| --- | --- | --- |
-| **StartSoft** | Feb 2026 — now | WorkUp (B2B platform) and Skynet Telecom (16,000+ users) |
-| **Remotion IT** | Jun 2025 — Feb 2026 | OKUPro EdTech app: MVP in 13 days, 20,000+ users |
-| **TexFlow** | Oct 2024 — Mar 2025 | Startup app: complex forms, closed testing in Google Play |
-| **Hello IT** | Oct 2023 — Aug 2024 | Commercial Flutter apps for clients |
-| **Sanarip Dolboor** | Apr 2023 — Aug 2023 | UI development, bug fixing, Agile team |
-
-🎓 Kyrgyz National University named after J. Balasagyn — Software Engineering, 2019–2023
-
 ## 📊 GitHub Stats
 
 <div align="center">
@@ -108,11 +77,32 @@
 
 </div>
 
+## 💻 Tech Stack
+
+<p><img src="https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white" alt="Flutter"> <img src="https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white" alt="Dart"> <img src="https://img.shields.io/badge/Firebase-DD2C00?style=for-the-badge&logo=firebase&logoColor=white" alt="Firebase"> <img src="https://img.shields.io/badge/Hive-FFA000?style=for-the-badge&logo=hive&logoColor=white" alt="Hive"> <img src="https://img.shields.io/badge/Shorebird-0F172A?style=for-the-badge&logo=flutter&logoColor=white" alt="Shorebird"> <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git"> <img src="https://img.shields.io/badge/GitLab-FC6D26?style=for-the-badge&logo=gitlab&logoColor=white" alt="GitLab"> <img src="https://img.shields.io/badge/Jira-0052CC?style=for-the-badge&logo=jira&logoColor=white" alt="Jira"> <img src="https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white" alt="Figma"> <img src="https://img.shields.io/badge/iOS-000000?style=for-the-badge&logo=apple&logoColor=white" alt="iOS"> <img src="https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white" alt="Android"></p>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/stack-dark.svg">
+  <img src="./assets/stack-light.svg" alt="Tech stack">
+</picture>
+
+## 💼 Experience
+
+| Company | Period | What I did |
+| --- | --- | --- |
+| **StartSoft** | Feb 2026 — now | WorkUp (B2B platform) and Skynet Telecom (16,000+ users) |
+| **Remotion IT** | Jun 2025 — Feb 2026 | OKUPro EdTech app: MVP in 13 days, 20,000+ users |
+| **TexFlow** | Oct 2024 — Mar 2025 | Startup app: complex forms, closed testing in Google Play |
+| **Hello IT** | Oct 2023 — Aug 2024 | Commercial Flutter apps for clients |
+| **Sanarip Dolboor** | Apr 2023 — Aug 2023 | UI development, bug fixing, Agile team |
+
+🎓 Kyrgyz National University named after J. Balasagyn — Software Engineering, 2019–2023
+
 ## 🐍 Contributions
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Nurzhigit97/github-profile/output/snake-dark.svg">
-  <img src="https://raw.githubusercontent.com/Nurzhigit97/github-profile/output/snake-light.svg" alt="Contribution graph eaten by a snake">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Nurzhigit97/Nurzhigit97/output/snake-dark.svg">
+  <img src="https://raw.githubusercontent.com/Nurzhigit97/Nurzhigit97/output/snake-light.svg" alt="Contribution graph eaten by a snake">
 </picture>
 
 <div align="center"><sub>Projects and stack are synced daily from my portfolio database · updated 2026-12-11</sub></div>

@@ -70,7 +70,7 @@ function stackBadges(skills) {
   return [
     ...STACK_BADGES.filter(([skill]) => names.has(skill)).map(([, label, color, logo]) => stackBadge(label, color, logo)),
     ...PLATFORM_BADGES.map(([label, color, logo]) => stackBadge(label, color, logo)),
-  ].join('\n');
+  ].join(' ');
 }
 
 // Внешние карточки статистики: тёмная и светлая версии через <picture>.
@@ -117,20 +117,6 @@ ${rows.join('\n')}
 
 <sub>Click a card to open the app or website · more details, screenshots and store links in the <a href="${PORTFOLIO}#projects">portfolio</a>.</sub>
 
-## 💻 Tech Stack
-
-${stackBadges(skills)}
-
-${picture('stack', 'Tech stack')}
-
-## 💼 Experience
-
-| Company | Period | What I did |
-| --- | --- | --- |
-${EXPERIENCE.map(([c, p, w]) => `| **${c}** | ${p} | ${w} |`).join('\n')}
-
-🎓 Kyrgyz National University named after J. Balasagyn — Software Engineering, 2019–2023
-
 ## 📊 GitHub Stats
 
 <div align="center">
@@ -146,6 +132,20 @@ ${themed(streak('dark'), streak('default'), 'GitHub streak stats')}
 ${themed(trophies('onedark'), trophies('flat'), 'GitHub trophies')}
 
 </div>
+
+## 💻 Tech Stack
+
+<p>${stackBadges(skills)}</p>
+
+${picture('stack', 'Tech stack')}
+
+## 💼 Experience
+
+| Company | Period | What I did |
+| --- | --- | --- |
+${EXPERIENCE.map(([c, p, w]) => `| **${c}** | ${p} | ${w} |`).join('\n')}
+
+🎓 Kyrgyz National University named after J. Balasagyn — Software Engineering, 2019–2023
 
 ## 🐍 Contributions
 
