@@ -33,4 +33,4 @@
 
 <a href="#-tech-stack"><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./assets/stack-mobile-dark.svg"><source media="(max-width: 600px)" srcset="./assets/stack-mobile-light.svg"><source media="(prefers-color-scheme: dark)" srcset="./assets/stack-dark.svg"><img src="./assets/stack-light.svg" alt="Tech stack"></picture></a>
 
-<div align="center"><sub>Stack is synced daily from my portfolio database · updated 2026-12-15</sub></div>
+<div align="center"><sub>Stack is synced daily from my portfolio database · updated 2026-12-16</sub></div>
